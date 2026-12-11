@@ -36,6 +36,7 @@ Here are a few community-recommended and personally tested services. Prices are 
 - **[Signulous](https://signulous.com/)** — around €20, quite pricy but the community seems to trust them.  
 - **[AppTesters](https://apptesters.org/)** — €15 with a “lifetime” option (renewed yearly). Redditors say after being revoked they had to wait a long time to get there new cert 
 - **[DxSign](https://dxsign.cc)** — Currently out of stock but usually €5, + €3 for revoke protection, but has mixed reviews and website seems out of date at the time of writing. 
+- **[CertDrop](https://certdrop.app/)** — US$8 (Basic, 30-day revocation protection), US$11 (Plus, 180 days) or US$14 (Full, 330 days). Same certificate on every plan, valid for up to 360 days, with one replacement if Apple revokes it within the protection period. Card and Apple Pay via Stripe or crypto, files (.p12, mobileprovision, password) delivered automatically by email. iCloud email addresses are not accepted.
  
 Most of the time its a gamble as to witch service to chose, all ican say would be my option. You can read 
 
